@@ -113,6 +113,7 @@ Short dramas are vertical-format episodic series, typically 1-3 minutes per epis
 - [Kling AI (可灵)](https://klingai.com) - Kuaishou's AI video generation model, widely adopted for short drama prototyping.
 - [Minimax Hailuo](https://hailuoai.video) - AI video generation platform increasingly used in the short drama pipeline.
 - [Runway ML](https://runwayml.com) - AI creative tools for video editing and effects, used in short drama post-production.
+- [Seedance Video Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/seedance-video) - Agent workflow for drafting short-drama shots with character reference images and extending a prior clip through the metered Ace Data Cloud API.
 - [Final Draft](https://www.finaldraft.com) - Industry-standard screenwriting software applicable to short drama scripts.
 
 ## News & Media
