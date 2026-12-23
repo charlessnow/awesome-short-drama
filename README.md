@@ -32,6 +32,7 @@ Short dramas are vertical-format episodic series, typically 1-3 minutes per epis
 - [HiShort](https://www.hishort.tv) - Short drama app with multi-language subtitles.
 - [Kaluah](https://www.kaluah.com) - Short drama platform expanding into Latin American markets.
 - [iSeries](https://www.iseriesapp.com) - Short drama app popular in Southeast Asian markets.
+- [shows.video](https://shows.video) - Short drama series in vertical episodes of a few minutes, on the web, iPhone and Android.
 
 ### Chinese Language
 
