@@ -107,6 +107,7 @@ Short dramas are vertical-format episodic series, typically 1-3 minutes per epis
 
 ## Creator Resources
 
+- [AI Short Drama Maker](https://aishortdramamaker.com/) - Turns a story idea or script into an editable shot list, character reference sheets, 9:16 video shots and voice lines for vertical short dramas.
 - [ReelShort Creator Program](https://www.reelshort.com/creator) - Submit original content or scripts to ReelShort.
 - [DramaBox Creator Portal](https://www.dramaboxapp.com) - Guidelines for submitting content to DramaBox platform.
 - [Tongyi Wanxiang (通义万相)](https://tongyi.aliyun.com/wanxiang) - Alibaba's AI video generation tool used in short drama production.
