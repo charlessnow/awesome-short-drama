@@ -76,6 +76,7 @@ Short dramas are vertical-format episodic series, typically 1-3 minutes per epis
 
 - [MyDramaList](https://mydramalist.com) - Large community-driven database for Asian dramas including short dramas.
 - [Douban (豆瓣)](https://www.douban.com) - Chinese platform with user ratings and reviews for short dramas.
+- [Shortools](https://shortools.com/) - English-language short drama app comparison with store price examples, platform availability and notes on how apps are grouped.
 - [Viki](https://www.viki.com) - Streaming platform with some short drama content and community subtitling.
 - [ReelPulse Rankings](https://reelpulse.net/rankings) - Top 100 short drama apps ranked by content quality, UX, and value.
 - [短剧好 (duanjuhao)](https://duanjuhao.com) - Chinese-language short drama recommendations and viewing guides for overseas audiences.
