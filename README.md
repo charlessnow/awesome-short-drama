@@ -110,6 +110,7 @@ Short dramas are vertical-format episodic series, typically 1-3 minutes per epis
 - [ReelShort Creator Program](https://www.reelshort.com/creator) - Submit original content or scripts to ReelShort.
 - [DramaBox Creator Portal](https://www.dramaboxapp.com) - Guidelines for submitting content to DramaBox platform.
 - [Tongyi Wanxiang (通义万相)](https://tongyi.aliyun.com/wanxiang) - Alibaba's AI video generation tool used in short drama production.
+- [GenPlenty](https://genplenty.com/) - Animates a storyboard frame from a motion prompt to preview a camera move for a micro-drama scene.
 - [Kling AI (可灵)](https://klingai.com) - Kuaishou's AI video generation model, widely adopted for short drama prototyping.
 - [Minimax Hailuo](https://hailuoai.video) - AI video generation platform increasingly used in the short drama pipeline.
 - [Runway ML](https://runwayml.com) - AI creative tools for video editing and effects, used in short drama post-production.
